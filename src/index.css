@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  width: 90%;
+  height: 90%;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.sidebar {
+  flex: 1;
+  background: #1f2937;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h1 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.sidebar label {
+  display: block;
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.sidebar select, .sidebar button {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.sidebar button {
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.sidebar button:hover {
+  background: #2563eb;
+}
+
+.output-area {
+  flex: 2;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.output-area h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+pre {
+  background: #f9fafb;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 0.95rem;
+  max-height: 300px;
+  overflow-y: auto;
+}

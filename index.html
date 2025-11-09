@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Divide & Conquer Visualizer</title>
+  <link rel="stylesheet" href="./src/index.css">
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <h1>Divide & Conquer Visualizer</h1>
+
+      <label for="algo">Algorithm:</label>
+      <select id="algo">
+        <option value="closestPair">Closest Pair of Points</option>
+        <option value="karatsuba">Karatsuba Multiplication</option>
+      </select>
+
+      <label for="fileSelect">Input file:</label>
+      <select id="fileSelect"></select>
+
+      <button id="run">Run Algorithm</button>
+
+      <div id="status" style="margin-top:12px;font-size:0.85rem;color:#888;"></div>
+    </div>
+
+    <div class="output-area">
+      <h2>Input Preview</h2>
+      <pre id="working"></pre>
+
+      <h2>Final Result</h2>
+      <pre id="result"></pre>
+    </div>
+  </div>
+
+  <script type="module" src="./src/renderer.js"></script>
+</body>
+</html>
