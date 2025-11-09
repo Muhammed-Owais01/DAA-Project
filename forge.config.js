@@ -29,8 +29,8 @@ module.exports = {
       name: '@electron-forge/publisher-github',
       config: {
         repository: {
-          owner: 'owais',
-          name: 'daa-project',
+          owner: 'Muhammed-Owais01',
+          name: 'DAA-Project',
         },
         prerelease: true
       }
